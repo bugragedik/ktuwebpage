@@ -28,8 +28,9 @@ Mobil menü, haber şeridi okları ve form doğrulama
 Klavye erişimi, aria etiketleri ve “İçeriğe geç” bağlantısı
 prefers-reduced-motion desteği
 
-Klasör Yapısı
+## Klasör Yapısı
 
+```text
 .
 ├── index.html
 ├── tarihce.html
@@ -42,3 +43,4 @@ Klasör Yapısı
 ├── img/
 └── video/
     └── hero.mp4
+```
