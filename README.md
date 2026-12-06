@@ -29,6 +29,7 @@ Klavye erişimi, aria etiketleri ve “İçeriğe geç” bağlantısı
 prefers-reduced-motion desteği
 
 Klasör Yapısı
+
 .
 ├── index.html
 ├── tarihce.html
