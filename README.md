@@ -28,6 +28,10 @@ Mobil menü, haber şeridi okları ve form doğrulama
 Klavye erişimi, aria etiketleri ve “İçeriğe geç” bağlantısı
 prefers-reduced-motion desteği
 
+HTML, CSS, JavaScript geliştirme aşamasında Claude kullanılmıştır.
+Hero video haricindeki görseller KTÜ resmi sayfasından alınmıştır. 
+Hero video öğrenciler tarafından çekilmiştir. 
+
 ## Klasör Yapısı
 
 ```text
